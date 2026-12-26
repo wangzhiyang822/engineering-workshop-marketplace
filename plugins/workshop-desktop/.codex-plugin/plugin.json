@@ -1,6 +1,6 @@
 {
   "name": "workshop-desktop",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Windows 本地工程软件检测、连接诊断和离线检查",
   "author": {
     "name": "Engineering Workshop"
