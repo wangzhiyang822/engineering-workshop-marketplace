@@ -1,3 +1,5 @@
+![工研连接器 · 工程软件检测与连接诊断](assets/engineering-workshop.jpg)
+
 # 工研连接器 · 桌面版
 
 Windows x64 · V0.5.0 · 公开测试版
