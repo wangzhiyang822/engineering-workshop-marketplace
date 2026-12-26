@@ -1,0 +1,20 @@
+{
+  "name": "engineering-workshop-marketplace",
+  "interface": {
+    "displayName": "工研工具市场 · 桌面版"
+  },
+  "plugins": [
+    {
+      "name": "workshop-desktop",
+      "source": {
+        "source": "local",
+        "path": "./plugins/workshop-desktop"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Engineering"
+    }
+  ]
+}
