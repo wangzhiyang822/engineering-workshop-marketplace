@@ -1,11 +1,11 @@
 {
   "product": "workshop-desktop",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "files": {
-    ".codex-plugin/plugin.json": "c4c751b7b98dd629a69cd39266e87482fa1ecb6ddc1ae5d8ddcd11c334bb0b63",
+    ".codex-plugin/plugin.json": "8535da076c6af422b57f978a22b4ccacbcc32f75afc208b5e8b851c378133d29",
     ".mcp.json": "d064496f59c5f1eb1a14ef2a844f9fe8a634d95e4c1a513d02a36417f84dcb26",
     "assets/logo.svg": "19975b371515251e4103dc81efde6e1343392adcd131bfb0bba61e8a8ceca8cd",
-    "Workshop.exe": "a55b72391aa60653c2d50e69f9d87560609f889618b9a606cde188501b49c6e7",
+    "Workshop.exe": "e0b477157c4906a61b432a448530413d6f3bd2f1fa844603f34b1032a2fff0e3",
     "WorkshopCore.dll": "69c8d9d80866ef017b0b202d199d9980747c6b5f613aa4343660a83435339ce4"
   }
 }

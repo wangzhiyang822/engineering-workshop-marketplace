@@ -1,6 +1,6 @@
 {
   "name": "workshop-desktop",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Windows 本地工程软件检测、连接诊断和离线检查",
   "author": {
     "name": "Engineering Workshop"
@@ -13,7 +13,7 @@
   },
   "interface": {
     "displayName": "工研连接器 · 桌面版",
-    "shortDescription": "从侧边栏检测工程软件，启用内置适配器",
+    "shortDescription": "从侧边栏检测工程软件，自动启用可用适配器",
     "longDescription": "收录 31 个软件条目。可用能力以各条目的标记为准。仅支持 Windows 桌面本地执行。",
     "developerName": "Engineering Workshop",
     "category": "Engineering",
